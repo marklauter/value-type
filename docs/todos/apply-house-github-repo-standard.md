@@ -14,8 +14,8 @@ Closed 2026-07-29. Every item is applied or declined; see Done, Declined, and
 Closed questions below. The one thing outstanding is PR #1 merging, which
 lands the workflow files on `main`. The PR tracks that.
 
-Bring `marklauter/value-type` in line with `marklauter/plumber` and
-`marklauter/pool`, the two reference repos for the house standard. The
+Bring `msl-armory/value-type` in line with `msl-armory/plumber` and
+`msl-armory/pool`, the two reference repos for the house standard. The
 branch ruleset is already applied.
 
 ## Done
@@ -65,9 +65,9 @@ Both reference repos carry these; value-type matches on every row as of
 Apply with:
 
 ```sh
-gh api repos/marklauter/value-type --method PATCH \
+gh api repos/msl-armory/value-type --method PATCH \
   -F delete_branch_on_merge=true -F allow_auto_merge=true
-gh api repos/marklauter/value-type/actions/permissions/fork-pr-contributor-approval \
+gh api repos/msl-armory/value-type/actions/permissions/fork-pr-contributor-approval \
   --method PUT -f approval_policy=all_external_contributors
 ```
 
