@@ -9,7 +9,7 @@
 
 	<ItemGroup>
 		<!-- IParse<TSelf>.Parse returns Result<TSelf>, so Results is a public-surface dependency, not an implementation detail. -->
-		<PackageVersion Include="MSL.Results" Version="1.0.0" />
+		<PackageVersion Include="MSL.Results" Version="1.0.1" />
 	</ItemGroup>
 
 	<ItemGroup>
