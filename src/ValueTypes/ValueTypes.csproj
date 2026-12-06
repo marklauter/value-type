@@ -9,8 +9,8 @@
 		<Authors>Mark Lauter</Authors>
 		<Description>Contracts for strongly-typed wrappers that embed a primitive in the domain. IValueType&lt;TSelf, TValue&gt; is self-referential (CRTP) so its static abstract members resolve through the type parameter at every call site: three arrows in — the fallible lift Parse (string to Result&lt;TSelf&gt;), the checked embedding of a primitive the caller already holds, and the unchecked embedding for values the caller vouches for — and one arrow out, the projection back to the primitive. Validation lives in Checked, and Parse factors through it, so a lifted value is trusted everywhere downstream. ITryParse opts a type into the BCL bool-plus-out shape for ASP.NET model binding, without putting transport concerns in the domain contract.</Description>
 		<Copyright>Copyright (c) 2026 Mark Lauter</Copyright>
-		<PackageProjectUrl>https://github.com/marklauter/value-type</PackageProjectUrl>
-		<RepositoryUrl>https://github.com/marklauter/value-type</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/msl-armory/value-type</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/msl-armory/value-type</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<PackageTags>value-object;value-type;primitive-obsession;parse-dont-validate;strongly-typed;wrapper;domain-modeling;ddd;functional;result;validation;dotnet;msl-armory</PackageTags>
 		<NeutralLanguage>en-US</NeutralLanguage>

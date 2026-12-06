@@ -1,9 +1,9 @@
-[![.NET Tests](https://github.com/marklauter/value-type/actions/workflows/dotnet.tests.yml/badge.svg)](https://github.com/marklauter/value-type/actions/workflows/dotnet.tests.yml)
-[![.NET Publish](https://github.com/marklauter/value-type/actions/workflows/dotnet.publish.yml/badge.svg)](https://github.com/marklauter/value-type/actions/workflows/dotnet.publish.yml)
+[![.NET Tests](https://github.com/msl-armory/value-type/actions/workflows/dotnet.tests.yml/badge.svg)](https://github.com/msl-armory/value-type/actions/workflows/dotnet.tests.yml)
+[![.NET Publish](https://github.com/msl-armory/value-type/actions/workflows/dotnet.publish.yml/badge.svg)](https://github.com/msl-armory/value-type/actions/workflows/dotnet.publish.yml)
 [![NuGet](https://img.shields.io/nuget/v/MSL.ValueTypes?logo=nuget)](https://www.nuget.org/packages/MSL.ValueTypes/)
 [![.NET](https://img.shields.io/badge/.NET-10.0-blue)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0/)
 
-![MSL Armory](https://raw.githubusercontent.com/marklauter/value-type/main/images/msl.armory.small.png "MSL Armory")
+![MSL Armory](https://raw.githubusercontent.com/msl-armory/value-type/main/images/msl.armory.small.png "MSL Armory")
 
 # ValueTypes
 
@@ -15,7 +15,7 @@ Contracts for strongly-typed wrappers that embed a primitive in your domain, so 
 dotnet add package MSL.ValueTypes
 ```
 
-ValueTypes targets .NET 10 and builds on [MSL.Results](https://github.com/marklauter/result): `Parse` returns a `Result<TSelf>`, so a rejection is a value rather than an exception.
+ValueTypes targets .NET 10 and builds on [MSL.Results](https://github.com/msl-armory/result): `Parse` returns a `Result<TSelf>`, so a rejection is a value rather than an exception.
 
 ## Parse, don't validate
 
@@ -113,4 +113,4 @@ Types that never bind from a route carry none of this.
 | `ValueParser.TryParse<TSelf>` | The canonical `TryParse` body. Projects `Parse` to `bool`-plus-`out`, discarding errors. |
 
 ---
-[Repository](https://github.com/marklauter/value-type) · [NuGet](https://www.nuget.org/packages/MSL.ValueTypes/) · [MIT License](https://github.com/marklauter/value-type/blob/main/LICENSE) · [Report an issue](https://github.com/marklauter/value-type/issues)
+[Repository](https://github.com/msl-armory/value-type) · [NuGet](https://www.nuget.org/packages/MSL.ValueTypes/) · [MIT License](https://github.com/msl-armory/value-type/blob/main/LICENSE) · [Report an issue](https://github.com/msl-armory/value-type/issues)
